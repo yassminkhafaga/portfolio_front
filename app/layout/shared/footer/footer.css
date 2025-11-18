@@ -1,0 +1,41 @@
+.footer {
+  width: 100%;
+  background: #111;
+  padding: 25px 0;
+  margin-top: 40px;
+  color: #ddd;
+}
+
+.footer-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  text-align: center;
+}
+
+.footer-text {
+  font-size: 15px;
+  margin-bottom: 10px;
+  color: #ccc;
+}
+
+.footer-text .brand {
+  color: #a794ff;
+  font-weight: 600;
+}
+
+.footer-social {
+  margin-top: 8px;
+}
+
+.footer-social a {
+  margin: 0 10px;
+  color: #a794ff;
+  font-size: 22px;
+  transition: 0.3s;
+}
+
+.footer-social a:hover {
+  color: white;
+  transform: translateY(-3px);
+}

@@ -1,0 +1,15 @@
+<section class="services" id="services">
+  <div class="services-header">
+    <h4>What I Do</h4>
+
+    <h2>{{ header?.title }}</h2>
+    <p>{{ header?.subtitle }}</p>
+  </div>
+
+  <div class="services-cards">
+    <div class="service-card" *ngFor="let item of services">
+      <h3> {{ item.title }}</h3>
+      <p>{{ item.description }}</p>
+    </div>
+  </div>
+</section>

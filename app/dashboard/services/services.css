@@ -1,0 +1,114 @@
+/* MAIN CONTAINER */
+:host {
+  display: block;
+  padding: 25px;
+  max-width: 900px;
+  margin: 25px auto;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* SECTION TITLES */
+h2 {
+  margin: 20px 0 10px;
+  font-size: 24px;
+  color: #333;
+  font-weight: 700;
+}
+
+/* LABELS */
+label {
+  display: block;
+  font-weight: 600;
+  margin: 8px 0 5px;
+  color: #444;
+}
+
+/* INPUTS + TEXTAREAS */
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #bbb;
+  outline: none;
+  margin-bottom: 12px;
+  transition: 0.2s;
+  font-size: 15px;
+  background: #fafafa;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #4CAF50;
+  background: white;
+}
+
+/* SECTIONS DIVISION */
+hr {
+  margin: 25px 0;
+  border: 0;
+  border-bottom: 1px solid #eee;
+}
+
+/* BUTTONS */
+button {
+  padding: 10px 18px;
+  border: 0;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: .2s;
+  margin-right: 6px;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* SAVE HEADER BUTTON */
+button:nth-of-type(1) {
+  background: #4CAF50;
+  color: white;
+}
+
+/* ADD SERVICE BUTTON */
+button:nth-of-type(2) {
+  background: #2196F3;
+  color: white;
+}
+
+/* UPDATE BUTTON */
+button.update-btn {
+  background: #1976d2;
+  color: white;
+}
+
+/* DELETE BUTTON */
+button.delete-btn {
+  background: #f44336;
+  color: white;
+}
+
+/* SERVICE CARD */
+.service-card {
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  border-left: 5px solid #4CAF50;
+}
+
+/* TEXTAREAS IN SERVICE CARDS */
+.service-card textarea {
+  resize: none;
+}
+
+/* LAYOUT FOR SERVICES */
+.service-card input,
+.service-card textarea {
+  background: white;
+  border: 1px solid #ccc;
+}

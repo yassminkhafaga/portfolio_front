@@ -1,0 +1,30 @@
+<h2>Header</h2>
+
+<label>Title</label>
+<input [(ngModel)]="header.title">
+
+<label>Subtitle</label>
+<input [(ngModel)]="header.subtitle">
+
+<button (click)="saveHeader()">Save Header</button>
+
+<hr>
+
+<h2>Add New Service</h2>
+
+<input placeholder="Title" [(ngModel)]="newService.title">
+<textarea placeholder="Description" [(ngModel)]="newService.description"></textarea>
+
+<button (click)="addService()">Add</button>
+
+<hr>
+
+<h2>Services</h2>
+
+<div *ngFor="let s of services"class="service-card">
+  <input [(ngModel)]="s.title">
+  <textarea [(ngModel)]="s.description"></textarea>
+
+  <button (click)="updateService(s)">Update</button>
+  <button (click)="deleteService(s._id)">Delete</button>
+</div>

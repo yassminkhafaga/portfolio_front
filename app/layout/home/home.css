@@ -1,0 +1,49 @@
+body{
+    background-color:#c9c4e2}
+    
+body{
+    background-color:#c9c4e2}
+    
+.home {
+  background: url("https://images.unsplash.com/photo-1508830524289-0adcbe822b40?ixlib=rb-1.2.1&q=80&fm=jpg&crop=entropy&cs=tinysrgb&w=1080&fit=max")
+    center/cover no-repeat;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding-left: 10%;
+  background-attachment: scroll;
+  min-height: 100vh;
+}
+
+.home h1 {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.home h1 span {
+  color: #b0b3ff;
+}
+
+.home p {
+  font-size: 1.2rem;
+  margin-top: 10px;
+}
+
+/* Social Media Icons */
+.social-links {
+  margin-top: 25px;
+  display: flex;
+  gap: 20px;
+}
+
+.social-links a {
+  color: white;
+  font-size: 1.4rem;
+  transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+  color: #b0b3ff;
+  transform: translateY(-4px);
+}

@@ -1,0 +1,44 @@
+<section class="about-dashboard">
+  <h2>Dashboard - Edit About Section</h2>
+
+  <div class="form-section">
+    <h3>General Info</h3>
+    <div class="form-group">
+      <label for="header">Header:</label>
+      <input id="header" type="text" [(ngModel)]="aboutData.header" placeholder="Header">
+    </div>
+
+    <div class="form-group">
+      <label for="description">Description:</label>
+      <textarea id="description" [(ngModel)]="aboutData.description" placeholder="Description"></textarea>
+    </div>
+
+    <div class="form-group">
+      <label for="imageUrl">Profile Image URL:</label>
+      <input id="imageUrl" type="text" [(ngModel)]="aboutData.imageUrl" placeholder="Image URL">
+    </div>
+  </div>
+
+  <div class="form-section">
+    <h3>Career</h3>
+    <div *ngFor="let job of aboutData.career; let i = index" class="career-item">
+      <div class="form-group">
+        <label>Title:</label>
+        <input type="text" [(ngModel)]="job.title" placeholder="Job Title">
+      </div>
+      <div class="form-group">
+        <label>Period:</label>
+        <input type="text" [(ngModel)]="job.period" placeholder="Period">
+      </div>
+      <div class="form-group">
+        <label>Description:</label>
+        <textarea [(ngModel)]="job.description" placeholder="Description"></textarea>
+      </div>
+      <button type="button" (click)="removeCareer(i)">Remove</button>
+      <hr>
+    </div>
+    <button type="button" (click)="addCareer()">Add Career</button>
+  </div>
+
+  <button class="save-btn" (click)="updateAbout()">Save Changes</button>
+</section>

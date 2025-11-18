@@ -1,0 +1,55 @@
+<section class="home-dashboard">
+  <h2>Dashboard - Edit Home Section</h2>
+
+  <div class="form-section">
+    <h3>General Info</h3>
+    <div class="form-group">
+      <label for="name">Name:</label>
+      <input id="name" type="text" [(ngModel)]="homeData.name" placeholder="Name">
+    </div>
+
+    <div class="form-group">
+      <label for="job">Job:</label>
+      <input id="job" type="text" [(ngModel)]="homeData.job" placeholder="Job">
+    </div>
+
+    <div class="form-group">
+      <label for="backgroundImage">Background Image URL:</label>
+      <input id="backgroundImage" type="text" [(ngModel)]="homeData.backgroundImage" placeholder="Image URL">
+    </div>
+  </div>
+
+  <div class="form-section">
+    <h3>Social Links</h3>
+    <div class="form-group">
+      <label for="facebook">Facebook:</label>
+      <input id="facebook" type="text" [(ngModel)]="homeData.socials.facebook" placeholder="Facebook URL">
+    </div>
+    <div class="form-group">
+      <label for="instagram">Instagram:</label>
+      <input id="instagram" type="text" [(ngModel)]="homeData.socials.instagram" placeholder="Instagram URL">
+    </div>
+    <div class="form-group">
+      <label for="linkedin">LinkedIn:</label>
+      <input id="linkedin" type="text" [(ngModel)]="homeData.socials.linkedin" placeholder="LinkedIn URL">
+    </div>
+    <div class="form-group">
+      <label for="github">GitHub:</label>
+      <input id="github" type="text" [(ngModel)]="homeData.socials.github" placeholder="GitHub URL">
+    </div>
+    <div class="form-group">
+      <label for="whatsapp">WhatsApp:</label>
+      <input id="whatsapp" type="text" [(ngModel)]="homeData.socials.whatsapp" placeholder="WhatsApp URL">
+    </div>
+    <div class="form-group">
+      <label for="phone">Phone:</label>
+      <input id="phone" type="text" [(ngModel)]="homeData.socials.phone" placeholder="Phone Number">
+    </div>
+    <div class="form-group">
+      <label for="email">Email:</label>
+      <input id="email" type="text" [(ngModel)]="homeData.socials.email" placeholder="Email">
+    </div>
+  </div>
+
+  <button class="save-btn" (click)="updateHome()">Save Changes</button>
+</section>

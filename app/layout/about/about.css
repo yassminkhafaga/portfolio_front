@@ -1,0 +1,29 @@
+
+.about {
+  padding: 60px 8%;
+  min-height: 100vh;
+  color: #0e0e20;
+}
+
+.about-container {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.about-left { flex: 2; min-width: 280px; }
+.about-right { flex: 1; min-width: 260px; display:flex; justify-content:center; }
+
+.about-header { display:flex; gap:20px; align-items:center; margin-bottom:20px; }
+.about-header h2 { font-size: 2rem; font-weight:700; color:#0e0e20; }
+.about-header img {
+  width:160px; height:160px; object-fit:cover; border-radius:12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15); transition: transform .3s ease;
+}
+.about-header img:hover { transform: scale(1.03); box-shadow:0 10px 25px rgba(0,0,0,0.2); }
+
+.career-card {
+  background:#0e0e20; color:#fff; padding:25px; border-radius:12px; width:100%;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+}

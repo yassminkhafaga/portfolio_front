@@ -1,0 +1,83 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #c9c4e2;
+  color: #0e0e20;
+  scroll-behavior: smooth;
+}
+
+/* Navbar */
+header {
+  background: #222;
+  padding: 10px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+  padding-bottom: 5px;
+  border-bottom: 2px solid transparent;
+}
+
+/* الحالة العادية والـ:hover */
+.nav-links a:hover,
+.nav-links a.active {
+  color: #7b8bff;
+  border-bottom: 2px solid #7b8bff;
+}
+
+/* لما تبقي في الـsection المعين */
+#home:target ~ header .nav-links a[href="#home"],
+#about:target ~ header .nav-links a[href="#about"],
+#services:target ~ header .nav-links a[href="#services"],
+#contact:target ~ header .nav-links a[href="#contact"] {
+  color: #7b8bff;
+  border-bottom: 2px solid #7b8bff;
+}
+
+.btn-cv {
+  background: #0e0e20;
+  color: white;
+  padding: 8px 20px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-cv:hover {
+  background: #7b8bff;
+  color: #fff;
+}
+.nav-links a.active {
+  color: #fff;           /* لون النص */
+  background-color: #007bff; /* لون الخلفية */
+  border-radius: 5px;
+  padding: 5px 10px;
+}

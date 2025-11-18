@@ -1,0 +1,15 @@
+<section class="home" id="home" >
+  <div class="content">
+    <h1>{{homeData?.name}} </h1>
+    <p>{{homeData?.job}}</p>
+    <div class="social-links">
+      <a *ngIf="homeData?.socials?.facebook" [href]="homeData?.socials?.linkedin" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+      <a  *ngIf="homeData?.socials?.github" [href]="homeData?.socials?.github" target="_blank" title="GitHub"> <i class="fab fa-github"></i></a>
+      <a  *ngIf="homeData?.socials?.whatsapp" [href]="homeData?.socials?.whatsapp" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+      <a  *ngIf="homeData?.socials?.phone" [href]="homeData?.socials?.phone" title="Phone"><i class="fas fa-phone"></i></a>
+      <a *ngIf="homeData?.socials?.facebook" [href]="homeData?.socials?.email" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+      <a *ngIf="homeData?.socials?.instagram" [href]="homeData?.socials?.instagram" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+      <a *ngIf="homeData?.socials?.email" [href]="homeData?.socials?.email" title="Email"><i class="fas fa-envelope"></i></a>
+    </div>
+  </div>
+</section>
